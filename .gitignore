@@ -1,0 +1,101 @@
+# OS / Editor crap
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+*.log
+
+# Virtual envs
+env/
+venv/
+.venv/
+*.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data - DO NOT PUSH RAW OR HEAVY FILES
+data/raw/
+data/interim/
+data/tmp/
+*.parquet
+*.feather
+*.h5
+*.hdf5
+*.db
+*.sqlite
+*.zip
+
+# Raw & processed data (large files)
+01_data_ingestion/raw_kaggle/data/
+01_data_ingestion/universal_ingestion/data/
+**/data/raw/
+**/data/clean/
+*.csv
+*.parquet
+*.zip
+*.hdf5
+*.nc
+*.grib
+
+
+# Credentials / secrets
+*.env
+.env.*
+*.key
+*.json.secret
+*.pem
+
+# OS-specific
+desktop.ini
+# OS / Editor crap
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+*.log
+
+# Virtual envs
+env/
+venv/
+.venv/
+*.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data - DO NOT PUSH RAW OR HEAVY FILES
+data/raw/
+data/interim/
+data/tmp/
+*.parquet
+*.feather
+*.h5
+*.hdf5
+*.db
+*.sqlite
+*.zip
+
+# Credentials / secrets
+*.env
+.env.*
+*.key
+*.json.secret
+*.pem
+
+# OS-specific
+desktop.ini

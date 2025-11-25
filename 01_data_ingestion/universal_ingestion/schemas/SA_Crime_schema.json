@@ -1,0 +1,6 @@
+{
+  "Province": "object",
+  "Population": "int64",
+  "Area": "int64",
+  "Density": "float64"
+}
