@@ -5,6 +5,7 @@ This repository contains a complete, production-ready data science portfolio bui
 It covers every stage of a modern data project, including ingestion, cleaning, EDA, GIS mapping, machine learning, deployment, and cloud hosting.
 
 🚀 Project Structure
+
 01_data_ingestion/
     universal_ingestion/
         ingest.py
@@ -35,73 +36,49 @@ It covers every stage of a modern data project, including ingestion, cleaning, E
 
 08_cloud_deployment/
     deployment_notes.md
+    
 
 🧱 1. Data Ingestion & Cleaning Pipeline
 ✔ Fully automated universal CSV pipeline
 ✔ Generates:
-
 Cleaned Parquet files
-
 JSON schema
-
 JSON data profile
-
 Standardised column types
-
 Validated data structure
 
 ✔ Tools:
-
 pandas, pyarrow, json, pathlib
 
 🔍 2. Exploratory Data Analysis (EDA)
 
 Performed on:
-
 US Accidents Dataset (7M+ rows)
-
 SA Crime Statistics Dataset
 
 Includes:
-
 Missing value analysis
-
 Time-of-day patterns
-
 Weekend/weekday trends
-
 Correlations
-
 Feature distributions
-
 Outliers
-
 Accident severity distribution
-
 Visuals: matplotlib, seaborn, plotly
 
 🗺 3. GIS & Spatial Analysis
 
 Using:
-
 geopandas
-
 contextily
-
 kepler.gl
-
 folium
 
 Includes:
-
 Accident hotspot maps
-
 Spatial clustering (DBSCAN/HDBSCAN)
-
 Province-level crime choropleths
-
 Station-boundary overlays
-
 Risk area identification
 
 🤖 4. Machine Learning Model
@@ -110,27 +87,17 @@ Target:
 🎯 Predict accident severity using geospatial, temporal, and road environment features
 
 Models:
-
 Logistic Regression
-
 RandomForest
-
 XGBoost
-
 LightGBM
-
 Neural Networks (optional)
 
 Includes:
-
 Train/val/test splits
-
 Hyperparameter tuning
-
 Model explainability
-
 Feature importance
-
 ROC AUC analysis
 
 🔌 5. Model Deployment (FastAPI)
@@ -138,21 +105,15 @@ ROC AUC analysis
 A production-ready API exposing:
 
 /predict → returns severity class
-
 /health → system check
-
 /info → model metadata
 
 🖥 6. Streamlit Dashboard
 
 Interactive dashboard containing:
-
 EDA overview
-
 GIS maps
-
 Severity predictor
-
 Upload-your-own-data functionality
 
 ☁ 7. Cloud Deployment
@@ -160,17 +121,12 @@ Upload-your-own-data functionality
 Deployment options supported:
 
 Streamlit Cloud
-
 Render
-
 HuggingFace Spaces
-
 Google Cloud Run
-
 AWS EC2 (optional)
 
 Architecture:
-
 User → Streamlit → FastAPI Model API → ML Model → Response
 
 🧠 Tech Stack
